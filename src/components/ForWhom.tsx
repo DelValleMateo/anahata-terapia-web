@@ -88,7 +88,7 @@ function AudienceCard({
 
       {/* Description */}
       <div className="p-6">
-        <p className="text-[#5a4d40] text-[15px] leading-relaxed">
+        <p className="text-[#3d2d1e] text-[15px] leading-relaxed">
           {audience.description}
         </p>
       </div>
@@ -129,13 +129,13 @@ export default function ForWhom() {
             transition: "opacity 0.7s ease-out, transform 0.7s ease-out",
           }}
         >
-          <p className="text-[#3d0000] text-[13px] font-light tracking-[0.25em] uppercase mb-4">
+          <p className="text-[#7a5010] text-[13px] font-semibold tracking-[0.25em] uppercase mb-4">
             Para quién es esto
           </p>
-          <h2 className="text-[#4a3f34] text-3xl md:text-4xl font-bold mb-5">
+          <h2 className="text-[#1e1208] text-2xl sm:text-3xl md:text-4xl font-bold mb-5">
             Acompaño a quien lo necesite
           </h2>
-          <p className="text-[#5a4d40] text-lg max-w-xl mx-auto leading-relaxed">
+          <p className="text-[#3d2d1e] text-lg max-w-xl mx-auto leading-relaxed">
             Las terapias energéticas no son solo para personas. También trabajo
             con mascotas y con los espacios que habitás.
           </p>

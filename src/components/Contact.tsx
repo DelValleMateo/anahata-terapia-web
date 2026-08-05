@@ -61,10 +61,10 @@ export default function Contact() {
             transition: "opacity 0.8s ease-out, transform 0.8s ease-out",
           }}
         >
-          <p className="text-[#3d0000] text-[13px] font-light tracking-[0.25em] uppercase mb-5">
+          <p className="text-[#7a5010] text-[13px] font-semibold tracking-[0.25em] uppercase mb-5">
             Contacto
           </p>
-          <h2 className="text-[#4a3f34] text-3xl md:text-5xl font-bold mb-6 leading-snug">
+          <h2 className="text-[#1e1208] text-2xl sm:text-3xl md:text-5xl font-bold mb-6 leading-snug">
             Hablemos cuando estés listo
           </h2>
 
@@ -74,10 +74,24 @@ export default function Contact() {
             <div className="h-[1px] w-12 bg-[#c2a36b]" />
           </div>
 
-          <p className="text-[#5a4d40] text-lg md:text-xl leading-relaxed mb-12 max-w-2xl mx-auto">
+          <p className="text-[#3d2d1e] text-base md:text-xl leading-relaxed mb-8 max-w-2xl mx-auto">
             Escribime por WhatsApp y conversamos sin compromiso. Te cuento cómo
             trabajo y resolvemos juntos qué es lo que más te conviene.
           </p>
+
+          {/* Location info */}
+          <div className="flex items-center justify-center gap-2 mb-10">
+            <svg
+              className="w-4 h-4 text-[#c2a36b] flex-shrink-0"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+            </svg>
+            <span className="text-[#4a3f34] text-sm font-semibold">
+              Gualeguaychú, Entre Ríos · Sesiones online para todo el país
+            </span>
+          </div>
 
           {/* Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

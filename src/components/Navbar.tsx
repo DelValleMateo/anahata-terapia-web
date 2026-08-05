@@ -48,7 +48,7 @@ export default function Navbar() {
         {/* Logo */}
         <a
           href="#"
-          className="text-[#6b5343] font-semibold text-xl tracking-wide hover:text-[#4a3f34] transition-colors duration-300"
+          className="text-[#3d2010] font-semibold text-xl tracking-wide hover:text-[#1e1208] transition-colors duration-300"
           onClick={(e) => {
             e.preventDefault();
             window.scrollTo({ top: 0, behavior: "smooth" });
@@ -64,7 +64,7 @@ export default function Navbar() {
               key={link.href}
               href={link.href}
               onClick={(e) => handleNavClick(e, link.href)}
-              className="text-[#6b5343] text-[15px] hover:text-[#4a3f34] relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-[#c2a36b] hover:after:w-full after:transition-all after:duration-300 transition-colors duration-300 pb-0.5"
+              className="text-[#3d2010] text-[15px] hover:text-[#1e1208] relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-[#c2a36b] hover:after:w-full after:transition-all after:duration-300 transition-colors duration-300 pb-0.5"
             >
               {link.label}
             </a>
@@ -108,7 +108,7 @@ export default function Navbar() {
               key={link.href}
               href={link.href}
               onClick={(e) => handleNavClick(e, link.href)}
-              className="text-[#6b5343] text-lg hover:text-[#4a3f34] transition-colors duration-200"
+              className="text-[#3d2010] text-lg hover:text-[#1e1208] transition-colors duration-200"
               style={{ transitionDelay: `${i * 60}ms` }}
             >
               {link.label}

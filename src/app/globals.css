@@ -5,12 +5,13 @@
 
   --color-anahata-bg: #ece3d6;
   --color-anahata-bgCard: #f4ede2;
-  --color-anahata-text: #4a3f34;
-  --color-anahata-textMuted: #5a4d40;
+  --color-anahata-text: #1e1208;
+  --color-anahata-textMuted: #3d2d1e;
   --color-anahata-gold: #c2a36b;
+  --color-anahata-goldText: #7a5010;
   --color-anahata-cta: #8a6f5c;
-  --color-anahata-eyebrow: #3d0000;
-  --color-anahata-nav: #6b5343;
+  --color-anahata-eyebrow: #7a5010;
+  --color-anahata-nav: #3d2010;
   --color-anahata-footerBg: #4a3f34;
   --color-anahata-footerText: #f4ede2;
   --color-anahata-footerMuted: #d8cab8;
@@ -88,6 +89,21 @@ body {
   font-family: "Work Sans", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  /* Prevent horizontal overflow on mobile */
+  overflow-x: hidden;
+}
+
+/* Mobile: safe area padding for notched phones */
+@supports (padding: max(0px)) {
+  .safe-bottom {
+    padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+  }
+}
+
+/* Prevent text size adjustment on orientation change */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 /* Utility: initially hidden for animation on scroll */

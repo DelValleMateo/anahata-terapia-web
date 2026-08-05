@@ -105,10 +105,10 @@ function TherapyCard({
 
       {/* Content */}
       <div className="p-6">
-        <h3 className="text-[#4a3f34] text-[22px] font-bold mb-3">
+        <h3 className="text-[#1e1208] text-[22px] font-bold mb-3">
           {therapy.name}
         </h3>
-        <p className="text-[#5a4d40] text-[15px] leading-relaxed">
+        <p className="text-[#3d2d1e] text-[15px] leading-relaxed">
           {therapy.description}
         </p>
       </div>
@@ -148,13 +148,13 @@ export default function Therapies() {
               : "opacity-0 translate-y-8"
           }`}
         >
-          <p className="text-[#3d0000] text-[13px] font-light tracking-[0.25em] uppercase mb-4">
+          <p className="text-[#7a5010] text-[13px] font-semibold tracking-[0.25em] uppercase mb-4">
             Las terapias
           </p>
-          <h2 className="text-[#4a3f34] text-3xl md:text-4xl font-bold mb-5">
+          <h2 className="text-[#1e1208] text-2xl sm:text-3xl md:text-4xl font-bold mb-5">
             Lo que puedo ofrecerte
           </h2>
-          <p className="text-[#5a4d40] text-lg max-w-xl mx-auto leading-relaxed">
+          <p className="text-[#3d2d1e] text-lg max-w-xl mx-auto leading-relaxed">
             Cada terapia tiene su propósito. No las uso todas con todos: elijo
             la que corresponde según tu diagnóstico.
           </p>

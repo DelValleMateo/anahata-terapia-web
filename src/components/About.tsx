@@ -41,7 +41,7 @@ export default function About() {
       className="py-24 md:py-32 bg-[#f4ede2] overflow-hidden"
     >
       <div className="max-w-6xl mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           {/* Left: Content */}
           <div
             ref={rightRef}
@@ -51,15 +51,15 @@ export default function About() {
               transition: "opacity 0.7s ease-out, transform 0.7s ease-out",
             }}
           >
-            <p className="text-[#c2a36b] text-[13px] font-light tracking-[0.25em] uppercase mb-4">
+            <p className="text-[#7a5010] text-[13px] font-semibold tracking-[0.25em] uppercase mb-4">
               Quién soy
             </p>
-            <h2 className="text-[#4a3f34] text-3xl md:text-4xl font-bold mb-2">
+            <h2 className="text-[#1e1208] text-2xl sm:text-3xl md:text-4xl font-bold mb-2">
               Hola, soy Beatriz Timone
             </h2>
             <div className="h-[2px] w-16 bg-[#c2a36b] mb-6" />
 
-            <p className="text-[#4a3f34] text-[18px] leading-relaxed mb-8">
+            <p className="text-[#3d2d1e] text-[18px] leading-relaxed mb-8">
               Trabajo con terapias holísticas de forma online, acompañando a
               personas, mascotas y espacios a recuperar su equilibrio.
               <br /><br />
@@ -72,7 +72,7 @@ export default function About() {
 
             {/* Quote */}
             <blockquote className="border-l-4 border-[#c2a36b] pl-5 py-1">
-              <p className="text-[#5a4d40] text-[17px] leading-relaxed">
+              <p className="text-[#3d2d1e] text-[17px] leading-relaxed">
                 No creo en recetas iguales para todos. Por eso antes de
                 proponerte cualquier terapia, dedico tiempo a entender tu
                 momento. Mi forma de trabajar es directa y respetuosa: te

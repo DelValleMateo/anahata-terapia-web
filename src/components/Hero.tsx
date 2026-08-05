@@ -38,7 +38,7 @@ export default function Hero() {
       </div>
 
       {/* Content — centrado */}
-      <div className="relative z-10 w-full max-w-3xl mx-auto px-6 py-32 md:py-40 text-center">
+      <div className="relative z-10 w-full max-w-3xl mx-auto px-5 sm:px-6 py-28 md:py-40 text-center">
         {/* Eyebrow */}
         <p
           className={`text-[#3d0000] text-[13px] font-light tracking-[0.3em] uppercase mb-6 transition-all duration-700 ${
@@ -51,7 +51,7 @@ export default function Hero() {
 
         {/* Title */}
         <h1
-          className={`text-[#4a3f34] text-4xl md:text-5xl lg:text-[52px] font-bold leading-tight mb-6 transition-all duration-700 ${
+          className={`text-[#4a3f34] text-3xl sm:text-4xl md:text-5xl lg:text-[52px] font-bold leading-tight mb-6 transition-all duration-700 ${
             mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
           style={{ transitionDelay: "250ms" }}
@@ -62,17 +62,36 @@ export default function Hero() {
 
         {/* Subtitle */}
         <p
-          className={`text-[#5a4d40] text-lg md:text-xl mb-10 leading-relaxed transition-all duration-700 ${
+          className={`text-[#3d2d1e] text-base md:text-xl mb-4 leading-relaxed transition-all duration-700 ${
             mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
           style={{ transitionDelay: "400ms" }}
         >
           Terapias holísticas online para personas, mascotas y espacios.
           <br />
-          <span className="text-[#c2a36b] font-medium">
+          <span className="text-[#7a5010] font-semibold">
             Diagnóstico personalizado · Sesiones a medida.
           </span>
         </p>
+
+        {/* Location badge */}
+        <div
+          className={`flex items-center justify-center gap-2 mb-8 transition-all duration-700 ${
+            mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          }`}
+          style={{ transitionDelay: "480ms" }}
+        >
+          <svg
+            className="w-4 h-4 text-[#c2a36b] flex-shrink-0"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+          </svg>
+          <span className="text-[#4a3f34] text-sm font-semibold tracking-wide">
+            Gualeguaychú, Entre Ríos · Argentina
+          </span>
+        </div>
 
         {/* CTA */}
         <div

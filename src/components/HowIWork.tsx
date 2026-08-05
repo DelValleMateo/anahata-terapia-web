@@ -60,7 +60,7 @@ export default function HowIWork() {
       className="py-24 md:py-32 bg-[#f4ede2] overflow-hidden"
     >
       <div className="max-w-6xl mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           {/* Left: Image */}
           <div
             ref={leftRef}
@@ -94,15 +94,15 @@ export default function HowIWork() {
                 : "opacity-0 translate-x-10"
             }`}
           >
-            <p className="text-[#3d0000] text-[13px] font-light tracking-[0.25em] uppercase mb-4">
+            <p className="text-[#7a5010] text-[13px] font-semibold tracking-[0.25em] uppercase mb-4">
               Cómo trabajo
             </p>
-            <h2 className="text-[#4a3f34] text-3xl md:text-4xl font-bold mb-6 leading-snug">
+            <h2 className="text-[#1e1208] text-2xl sm:text-3xl md:text-4xl font-bold mb-6 leading-snug">
               Primero el diagnóstico,
               <br />
               después la terapia
             </h2>
-            <p className="text-[#5a4d40] text-lg leading-relaxed mb-10">
+            <p className="text-[#3d2d1e] text-lg leading-relaxed mb-10">
               Antes de cualquier sesión, hago un diagnóstico energético para
               entender dónde está el desequilibrio, si es físico, emocional o
               en el espacio donde vivís.
@@ -129,15 +129,15 @@ export default function HowIWork() {
                 >
                   {/* Number */}
                   <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[#8a6f5c]/10 border border-[#c2a36b]/40 flex items-center justify-center">
-                    <span className="text-[#c2a36b] text-sm font-semibold">
+                    <span className="text-[#7a5010] text-sm font-bold">
                       {step.number}
                     </span>
                   </div>
                   <div>
-                    <h3 className="text-[#4a3f34] text-xl font-bold mb-1">
+                    <h3 className="text-[#1e1208] text-xl font-bold mb-1">
                       {step.title}
                     </h3>
-                    <p className="text-[#5a4d40] text-[15px] leading-relaxed">
+                    <p className="text-[#3d2d1e] text-[15px] leading-relaxed">
                       {step.text}
                     </p>
                   </div>
